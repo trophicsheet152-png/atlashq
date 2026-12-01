@@ -25,7 +25,7 @@ The admin area is at `/admin`. The login page is at `/admin/login`. Only a perso
 
 ## Rate-limit namespace IDs
 
-The Worker uses Cloudflare Rate Limiting bindings. The IDs `91001` and `91002` in `wrangler.toml` must be unique in your Cloudflare account. If Wrangler reports that either namespace ID is already in use, change it to another unused integer before deploying. Rate limits are approximate and apply separately in each Cloudflare location.
+Static files live in `public/`; Wrangler deploys only that folder, not the repository root. The Worker uses Cloudflare Rate Limiting bindings. The IDs `91001` and `91002` in `wrangler.toml` must be unique in your Cloudflare account. If Wrangler reports that either namespace ID is already in use, change it to another unused integer before deploying. Rate limits are approximate and apply separately in each Cloudflare location.
 
 ## Current site limits
 
