@@ -188,3 +188,17 @@ img{display:block;max-width:100%}
 @media(max-width:760px){
   .lookbook-image-pair{min-height:0;aspect-ratio:8/5}
 }
+
+
+/* ATLAS HQ product colorways */
+.product-card-hood{margin-top:14px}
+.color-label{margin:26px 0 12px;color:#85847e;font-size:8px;font-weight:700;letter-spacing:.16em}
+.product-swatches{display:flex;align-items:center;gap:10px}
+.swatch{display:block;width:24px;height:24px;border-radius:50%;border:1px solid rgba(0,0,0,.12);box-shadow:0 0 0 3px rgba(0,0,0,0)}
+.swatch-red{background:#c62f39}
+.swatch-blue{background:#2459ae}
+.swatch-green{background:#276b48}
+.swatch-pink{background:#e99ab7}
+.swatch-black{background:#101010}
+.swatch-white{background:#fff;border:1px solid #bbb}
+.swatch-names{margin:10px 0 0;color:#777;font-size:8px;font-weight:700;letter-spacing:.1em;line-height:1.7}
