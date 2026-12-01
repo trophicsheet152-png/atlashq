@@ -17,7 +17,7 @@ Reviewed the current repository storefront files, available repository commit li
 - Added same-origin enforcement for POST endpoints, with no permissive CORS headers or OPTIONS support.
 - Added a bounded login request body, strict JSON content-type handling, generic errors, and safe DOM text rendering.
 - Added CSP, HSTS, X-Content-Type-Options, X-Frame-Options, Referrer-Policy, Permissions-Policy, and no-store/noindex on private routes.
-- Excluded Worker source, scripts, repo metadata, environment files, and project configuration from public static assets.
+- Restricted the static-asset upload directory to `public/`, excluding Worker source, scripts, repo metadata, environment files, and project configuration by design.
 - The storefront has no public forms, customer APIs, checkout, payment integration, or database. There is therefore no customer password table or database to hash. Do not add a database until a feature needs one.
 - Removed the placeholder bag/cart UI and its inert counter. No third-party runtime JavaScript or CSS dependencies are used.
 
