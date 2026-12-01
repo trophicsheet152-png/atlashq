@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090909">
+  <meta name="description" content="ATLAS HQ — Premium without the tag.">
+  <title>ATLAS HQ — Premium Without the Tag</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement">ATLAS HQ <span>·</span> PREMIUM WITHOUT THE TAG.</div>
+  <header class="site-header">
+    <a class="wordmark" href="#" aria-label="ATLAS HQ home">ATLAS<span>HQ</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#shop">SHOP</a>
+      <a href="#about">ABOUT</a>
+    </nav>
+    <button class="bag-button" id="bagButton" type="button" aria-label="Open bag">BAG <span id="bagCount">0</span></button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">THE EVERYDAY ESSENTIAL</p>
+        <h1>PREMIUM<br><span>WITHOUT</span><br>THE TAG.</h1>
+        <p class="hero-description">No loud logos. No extra noise. Just the essential.</p>
+        <a class="button button-light" href="#shop">EXPLORE THE DROP <span>↗</span></a>
+      </div>
+      <div class="hero-art" aria-label="Abstract black balaclava product illustration" role="img">
+        <div class="halo"></div>
+        <div class="mask-shape">
+          <div class="mask-opening"></div>
+          <div class="mask-seam"></div>
+        </div>
+        <span class="art-label">ATLAS / 001</span>
+      </div>
+      <div class="hero-index"><span>01</span> / THE ESSENTIAL</div>
+    </section>
+
+    <section class="ticker" aria-label="Brand statement">
+      <div>LESS LABEL. MORE VALUE. <span>✳</span> LESS LABEL. MORE VALUE. <span>✳</span> LESS LABEL. MORE VALUE. <span>✳</span></div>
+    </section>
+
+    <section class="shop-section" id="shop">
+      <div class="section-heading">
+        <div><p class="eyebrow">THE FIRST DROP</p><h2>ONE ESSENTIAL.</h2></div>
+        <p class="section-note">A clean start. Nothing extra.</p>
+      </div>
+      <article class="product-card">
+        <div class="product-visual">
+          <div class="product-glow"></div>
+          <div class="product-mask">
+            <div class="product-eye"></div>
+            <div class="product-stitch"></div>
+          </div>
+          <span class="product-number">PRODUCT 001</span>
+        </div>
+        <div class="product-info">
+          <div><p class="eyebrow">ATLAS HQ / 001</p><h3>THE ESSENTIAL MASK</h3><p class="product-description">A plain balaclava. A clean look. No unnecessary branding.</p></div>
+          <div class="product-bottom"><span class="price">PRICE ANNOUNCED SOON</span><button class="button button-dark" id="notifyButton" type="button">COMING SOON <span>↗</span></button></div>
+        </div>
+      </article>
+    </section>
+
+    <section class="manifesto" id="about">
+      <p class="eyebrow">THE ATLAS STANDARD</p>
+      <h2>GOOD STYLE DOESN'T<br>NEED A BIG LOGO.</h2>
+      <p>ATLAS HQ is built around the essentials. Straightforward pieces, considered design, and value without the unnecessary markup.</p>
+      <span class="manifesto-mark">A / HQ</span>
+    </section>
+  </main>
+
+  <footer>
+    <a class="wordmark" href="#">ATLAS<span>HQ</span></a>
+    <p>PREMIUM WITHOUT THE TAG.</p>
+    <span>© <span id="year"></span> ATLAS HQ</span>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
