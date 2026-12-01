@@ -27,6 +27,3 @@ period = 60
 
 [observability]
 enabled = true
-
-[secrets]
-required = ["ADMIN_PASSWORD_HASH", "SESSION_SECRET"]
