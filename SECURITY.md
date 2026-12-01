@@ -23,7 +23,7 @@ Reviewed the current repository storefront files, available repository commit li
 
 ## Items that still require owner action
 
-- Set `ADMIN_PASSWORD_HASH` and `SESSION_SECRET` using `wrangler secret put` before deploying. The Worker intentionally fails closed when those secrets or rate-limit bindings are missing.
+- Deploy the Worker code first. Then set `ADMIN_PASSWORD_HASH` and `SESSION_SECRET` as runtime Secrets in Settings > Variables and Secrets, or use `wrangler secret put`. The Worker intentionally fails closed while those secrets are missing.
 - Confirm the rate-limit namespace IDs are unused in the Cloudflare account.
 - Deploy the Worker configuration; updating GitHub files alone does not update the live Worker.
 - Review Cloudflare dashboard variables/secrets, routes, and access settings directly. This repository review cannot read Cloudflare account settings or existing secret values.
