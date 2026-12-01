@@ -97,8 +97,11 @@ async function importHmacKey(secret) {
 
 async function createSessionToken(secret) {
   const now = Math.floor(Date.now() / 1000);
+  const nonce = new Uint8Array(16);
+  crypto.getRandomValues(nonce);
   const payload = base64UrlEncode(encoder.encode(JSON.stringify({
     role: "owner",
+    sid: base64UrlEncode(nonce),
     iat: now,
     exp: now + SESSION_SECONDS
   })));
@@ -124,7 +127,8 @@ async function hasOwnerSession(request, env) {
     if (!validSignature) return false;
     const payload = JSON.parse(decoder.decode(base64UrlDecode(parts[0])));
     const now = Math.floor(Date.now() / 1000);
-    return payload.role === "owner" && Number.isInteger(payload.exp) && payload.exp > now &&
+    return payload.role === "owner" && /^[A-Za-z0-9_-]{22}$/.test(payload.sid) &&
+      Number.isInteger(payload.exp) && payload.exp > now &&
       Number.isInteger(payload.iat) && payload.iat <= now + 60;
   } catch {
     return false;
