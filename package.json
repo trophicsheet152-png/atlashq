@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "wrangler dev",
     "deploy": "wrangler deploy",
-    "check": "node --check src/index.js && node --check script.js && node --check admin-login.js && node --check admin/admin.js"
+    "check": "node --check src/index.js && node --check script.js && node --check admin-login.js && node --check admin/admin.js && node --check scripts/hash-password.mjs && node --check scripts/make-session-secret.mjs"
   },
   "devDependencies": {
     "wrangler": "^4.36.0"
