@@ -9,15 +9,14 @@ Static pre-launch storefront with a Cloudflare Worker protecting the owner area.
 3. Run `npm install`.
 4. Run `npm run dev` to preview the site locally.
 
-## Configure owner access before deploying
+## Configure owner access after the first Worker deploy
 
 Do not put passwords, tokens, or API keys in source files, GitHub, `wrangler.toml`, or normal `vars`.
 
 1. Run `node scripts/hash-password.mjs` in a terminal. Type a new owner password with at least 16 characters. The script hides the password and prints a PBKDF2 hash.
-2. Run `npx wrangler secret put ADMIN_PASSWORD_HASH` and paste the generated hash.
-3. Run `node scripts/make-session-secret.mjs` and copy the generated value.
-4. Run `npx wrangler secret put SESSION_SECRET` and paste that value.
-5. Deploy with `npm run deploy`.
+2. Deploy the Worker once with `npm run deploy`. The owner login stays unavailable until secrets are set.
+3. In Cloudflare, open Workers & Pages > atlashq > Settings > Variables and Secrets. Add `ADMIN_PASSWORD_HASH` and `SESSION_SECRET` as runtime Secrets.
+4. For a local CLI deployment instead, use `npx wrangler secret put ADMIN_PASSWORD_HASH` and `npx wrangler secret put SESSION_SECRET`.
 
 Never send either secret to anyone or put it in a chat message. If the session secret is replaced, all existing admin sessions stop working. To change the owner password, create a new hash and replace the `ADMIN_PASSWORD_HASH` secret.
 
