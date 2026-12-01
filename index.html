@@ -3,84 +3,146 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#090909">
-  <meta name="description" content="ATLAS HQ — Premium without the tag.">
+  <meta name="theme-color" content="#080808">
+  <meta name="description" content="ATLAS HQ — Premium without the tag. Plain essentials, no unnecessary branding.">
   <title>ATLAS HQ — Premium Without the Tag</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
-  <div class="announcement">ATLAS HQ <span>·</span> PREMIUM WITHOUT THE TAG.</div>
+  <div class="announcement">ATLAS HQ <span>—</span> DROP 001 / COMING SOON</div>
   <header class="site-header">
-    <a class="wordmark" href="#" aria-label="ATLAS HQ home">ATLAS<span>HQ</span></a>
+    <a class="wordmark" href="/" aria-label="ATLAS HQ home">ATLAS<span>HQ</span></a>
     <nav aria-label="Main navigation">
-      <a href="#shop">SHOP</a>
+      <a href="#collection">COLLECTION</a>
       <a href="#about">ABOUT</a>
     </nav>
-    <button class="bag-button" id="bagButton" type="button" aria-label="Open bag">BAG <span id="bagCount">0</span></button>
+    <a class="header-link" href="#collection">DROP 001 <span aria-hidden="true">↗</span></a>
   </header>
 
   <main>
     <section class="hero">
       <div class="hero-copy">
-        <p class="eyebrow">THE EVERYDAY ESSENTIAL</p>
+        <p class="eyebrow">THE FIRST DROP / ATLAS 001</p>
         <h1>PREMIUM<br><span>WITHOUT</span><br>THE TAG.</h1>
         <p class="hero-description">No loud logos. No extra noise. Just the essential.</p>
-        <a class="button button-light" href="#shop">EXPLORE THE DROP <span>↗</span></a>
+        <a class="button button-light" href="#collection">EXPLORE THE DROP <span aria-hidden="true">↘</span></a>
+        <p class="hero-footnote">PLAIN BY DESIGN. BUILT AROUND THE ESSENTIALS.</p>
       </div>
-      <div class="hero-art" aria-label="Abstract black balaclava product illustration" role="img">
-        <div class="halo"></div>
-        <div class="mask-shape">
-          <div class="mask-opening"></div>
-          <div class="mask-seam"></div>
-        </div>
-        <span class="art-label">ATLAS / 001</span>
-      </div>
-      <div class="hero-index"><span>01</span> / THE ESSENTIAL</div>
+      <figure class="hero-photo">
+        <img
+          src="https://images.pexels.com/photos/6899123/pexels-photo-6899123.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1800"
+          alt="Editorial portrait of a person wearing a plain black balaclava"
+          fetchpriority="high"
+          referrerpolicy="no-referrer">
+        <figcaption><span>CAMPAIGN STUDY / 001</span><span>PHOTO: ANNA SHVETS / PEXELS</span></figcaption>
+        <span class="photo-index" aria-hidden="true">01 / 02</span>
+      </figure>
+      <div class="hero-index"><span>01</span> — THE ESSENTIAL</div>
     </section>
 
     <section class="ticker" aria-label="Brand statement">
-      <div>LESS LABEL. MORE VALUE. <span>✳</span> LESS LABEL. MORE VALUE. <span>✳</span> LESS LABEL. MORE VALUE. <span>✳</span></div>
+      <div>LESS LABEL. MORE VALUE. <span>✳</span> PREMIUM WITHOUT THE TAG. <span>✳</span> LESS LABEL. MORE VALUE.</div>
     </section>
 
-    <section class="shop-section" id="shop">
+    <section class="collection section-wrap" id="collection">
       <div class="section-heading">
-        <div><p class="eyebrow">THE FIRST DROP</p><h2>ONE ESSENTIAL.</h2></div>
+        <div>
+          <p class="eyebrow">THE FIRST DROP</p>
+          <h2>ONE ESSENTIAL.</h2>
+        </div>
         <p class="section-note">A clean start. Nothing extra.</p>
       </div>
+
       <article class="product-card">
-        <div class="product-visual">
-          <div class="product-glow"></div>
-          <div class="product-mask">
-            <div class="product-eye"></div>
-            <div class="product-stitch"></div>
-          </div>
-          <span class="product-number">PRODUCT 001</span>
+        <div class="product-photo">
+          <img
+            src="https://images.pexels.com/photos/6899121/pexels-photo-6899121.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1400"
+            alt="Close editorial view of a plain black balaclava"
+            loading="lazy"
+            referrerpolicy="no-referrer">
+          <span class="image-tag">ATLAS / VISUAL STUDY 002</span>
         </div>
         <div class="product-info">
-          <div><p class="eyebrow">ATLAS HQ / 001</p><h3>THE ESSENTIAL MASK</h3><p class="product-description">A plain balaclava. A clean look. No unnecessary branding.</p></div>
-          <div class="product-bottom"><span class="price">PRICE ANNOUNCED SOON</span><button class="button button-dark" id="notifyButton" type="button">COMING SOON <span>↗</span></button></div>
+          <div>
+            <p class="eyebrow">ATLAS HQ / 001</p>
+            <h3>THE ESSENTIAL MASK</h3>
+            <p class="product-description">A plain black balaclava. No logo. No extra details. Just the piece.</p>
+          </div>
+          <div class="product-meta">
+            <div>
+              <span class="price-label">PRICE</span>
+              <strong>ANNOUNCED AT LAUNCH</strong>
+            </div>
+            <a class="button button-dark" href="#launch">COMING SOON <span aria-hidden="true">↗</span></a>
+          </div>
+          <p class="photo-disclaimer">Campaign imagery is for visual direction and may not show the final product.</p>
         </div>
       </article>
     </section>
 
-    <section class="manifesto" id="about">
-      <p class="eyebrow">THE ATLAS STANDARD</p>
-      <h2>GOOD STYLE DOESN'T<br>NEED A BIG LOGO.</h2>
-      <p>ATLAS HQ is built around the essentials. Straightforward pieces, considered design, and value without the unnecessary markup.</p>
-      <span class="manifesto-mark">A / HQ</span>
+    <section class="lookbook">
+      <div class="lookbook-copy">
+        <p class="eyebrow">THE ATLAS STANDARD</p>
+        <h2>GOOD STYLE<br>DOESN'T NEED<br>A BIG LOGO.</h2>
+        <p>ATLAS HQ is built around the essentials. Straightforward pieces, considered design, and value without the unnecessary markup.</p>
+        <a class="text-link" href="#about">THE IDEA BEHIND ATLAS <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="lookbook-photo">
+        <img
+          src="https://images.pexels.com/photos/6899123/pexels-photo-6899123.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1400"
+          alt="Black-on-black streetwear campaign portrait"
+          loading="lazy"
+          referrerpolicy="no-referrer">
+        <span>LESS, DONE BETTER.</span>
+      </div>
+    </section>
+
+    <section class="manifesto section-wrap" id="about">
+      <p class="eyebrow">THE ATLAS POINT OF VIEW</p>
+      <div class="manifesto-grid">
+        <h2>KEEP IT<br>ESSENTIAL.</h2>
+        <div>
+          <p>We believe a good piece does not need a loud label to speak for itself.</p>
+          <p>ATLAS HQ keeps the focus on the item, the fit, and the value. Nothing more than it needs to be.</p>
+          <span class="manifesto-mark">A / HQ — 001</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="launch-strip" id="launch">
+      <p class="eyebrow">FIRST DROP / 001</p>
+      <h2>THE ESSENTIAL IS<br>ON ITS WAY.</h2>
+      <p>We are getting the first release ready. Orders are not open yet.</p>
+      <button class="button button-light" type="button" data-toast="The first drop is not open yet. Check back soon.">CHECK BACK SOON <span aria-hidden="true">↗</span></button>
     </section>
   </main>
 
-  <footer>
-    <a class="wordmark" href="#">ATLAS<span>HQ</span></a>
-    <p>PREMIUM WITHOUT THE TAG.</p>
-    <span>© <span id="year"></span> ATLAS HQ</span>
+  <footer class="site-footer">
+    <div class="footer-top">
+      <a class="wordmark" href="/">ATLAS<span>HQ</span></a>
+      <p>PREMIUM WITHOUT THE TAG.</p>
+      <span>© <span id="year"></span> ATLAS HQ</span>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-links" aria-label="Policies">
+        <a href="/shipping.html">SHIPPING</a>
+        <a href="/refunds.html">RETURNS &amp; REFUNDS</a>
+        <a href="/privacy.html">PRIVACY</a>
+        <a href="/cookies.html">COOKIES</a>
+      </div>
+      <a class="footer-admin" href="/admin/login">OWNER LOGIN</a>
+    </div>
+    <p class="image-credit">Campaign imagery: Anna Shvets / <a href="https://www.pexels.com/photo/man-wearing-all-black-and-a-balaclava-6899123/" target="_blank" rel="noopener noreferrer">Pexels</a>. Images are editorial references, not a guarantee of final product details.</p>
   </footer>
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
-  <script src="script.js"></script>
+  <aside class="cookie-note" id="cookieNote" aria-label="Cookie notice" hidden>
+    <div>
+      <strong>YOUR PRIVACY.</strong>
+      <p>This site uses a local setting to remember this notice. The owner area uses a necessary login cookie. <a href="/cookies.html">Read the cookie notice.</a></p>
+    </div>
+    <button class="cookie-accept" id="cookieAccept" type="button">GOT IT</button>
+  </aside>
+  <script src="/script.js" defer></script>
 </body>
 </html>
